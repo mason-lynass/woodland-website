@@ -1,6 +1,6 @@
 # Woodland Theater
 
-a website for Woodland Theater, a venue and arts space in Seattle, WA. Made by Mason Lynass.
+a website for Woodland Theater, a venue and arts space in Seattle, WA. Made by Mason Lynass; maintained by Mason, Etan Berkowitz, and James Madson.
 
 https://www.woodlandtheater.org
 
