@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.css": "/static/css/main.b69e5fd6.css",
-    "main.js": "/static/js/main.ff90110c.js",
-    "static/js/787.78bfc86e.chunk.js": "/static/js/787.78bfc86e.chunk.js",
+    "main.css": "/static/css/main.b35cf1f6.css",
+    "main.js": "/static/js/main.6a24b11f.js",
+    "static/js/453.63fc7462.chunk.js": "/static/js/453.63fc7462.chunk.js",
     "static/media/landon.jpg": "/static/media/landon.0639968ac7abcfd3c9b2.jpg",
     "static/media/peg-at-woodland.webp": "/static/media/peg-at-woodland.75597ff78cce3de2dfc5.webp",
     "static/media/jm.jpg": "/static/media/jm.1cdd42fb50b3b14e075f.jpg",
@@ -15,12 +15,12 @@
     "static/media/WoodlandTheater_Logo_200px_height.webp": "/static/media/WoodlandTheater_Logo_200px_height.fceb0ada536ef2726685.webp",
     "static/media/instagram.svg": "/static/media/instagram.2964857818dad1b75fccf355259c5575.svg",
     "index.html": "/index.html",
-    "main.b69e5fd6.css.map": "/static/css/main.b69e5fd6.css.map",
-    "main.ff90110c.js.map": "/static/js/main.ff90110c.js.map",
-    "787.78bfc86e.chunk.js.map": "/static/js/787.78bfc86e.chunk.js.map"
+    "main.b35cf1f6.css.map": "/static/css/main.b35cf1f6.css.map",
+    "main.6a24b11f.js.map": "/static/js/main.6a24b11f.js.map",
+    "453.63fc7462.chunk.js.map": "/static/js/453.63fc7462.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.b69e5fd6.css",
-    "static/js/main.ff90110c.js"
+    "static/css/main.b35cf1f6.css",
+    "static/js/main.6a24b11f.js"
   ]
 }
